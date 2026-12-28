@@ -16,8 +16,8 @@ on:
         default: "ophub"
         type: choice
         options:
-          - unifreq
           - ophub
+          
       kernel_version:
         description: "Select kernel version"
         required: false
@@ -71,27 +71,16 @@ on:
         default: "resolute"
         type: choice
         options:
-          - trixie
-          - bookworm
-          - resolute
-          - noble
+         - resolute
+  
       kernel_sign:
         description: "Set the kernel custom signature"
         required: false
-        default: "-ophub"
+        default: "-GeeLas"
         type: choice
         options:
-          - -ophub
-          - -happy-new-year
-          - -dragon-boat-festival
-          - -mid-autumn-festival
-          - -happy-national-day
-          - -merry-christmas
-          - -spring-plowing
-          - -summer-growing
-          - -autumn-harvesting
-          - -winter-storing
-          - -GeeLas
+         - -GeeLas
+        
       kernel_config:
         description: "Set the path of kernel .config"
         required: false
@@ -235,9 +224,6 @@ jobs:
           gh_token: ${{ secrets.GITHUB_TOKEN }}
           body: |
             - These are Mainline `stable` kernels that provide support for `Armbian`, `OpenWrt` and `FnNAS`.
-            - It works with most `Amlogic`, `Rockchip`, and `Allwinner` devices. For specific details, please refer to the instructions on the homepage of each system's repository.
+            - It works with most `Amlogic`, devices. For specific details, please refer to the instructions on the homepage of each system's repository.
 
             <br />
-
-            - 这些是主线稳定内核，为 `Armbian`、`OpenWrt` 和 `FnNAS` 提供支持。
-            - 适用于 `amlogic`，`rockchip`，`allwinner` 的大部分设备，具体可以参考各系统仓库首页的说明。
