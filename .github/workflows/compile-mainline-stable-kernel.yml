@@ -223,7 +223,7 @@ jobs:
           make_latest: true
           gh_token: ${{ secrets.GITHUB_TOKEN }}
           body: |
-            - These are Mainline `stable` kernels that provide support for `OpenWrt`.
+            - These are Mainline `stable` kernels that provide support for `OpenWrt`...
             - It works with most `Amlogic`, devices. For specific details, please refer to the instructions on the homepage of each system's repository.
 
             <br />
